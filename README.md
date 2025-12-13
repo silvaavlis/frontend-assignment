@@ -35,8 +35,8 @@ https://frontend-assignment-git-main-silvaavlis-projects.vercel.app
 - Decorative UI elements for better user engagement
 
 ---
-## Time Spent
-21 Hours from scratch
+## Time Spent 
+  - 21 Hours from scratch
 ---
 ## Folder Structure
 src/
