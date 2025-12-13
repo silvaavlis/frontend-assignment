@@ -2,7 +2,13 @@
 
 The frontend modelled after the given blueprint as the assignment.
 
+-- Setup Info
+git clone https://github.com/silvaavlis/frontend-assignment.git
+cd frontend-assignment
+npm install
+npm run dev
 
+----
 ## Live Demo
 https://frontend-assignment-git-main-silvaavlis-projects.vercel.app
 
@@ -29,7 +35,9 @@ https://frontend-assignment-git-main-silvaavlis-projects.vercel.app
 - Decorative UI elements for better user engagement
 
 ---
-
+## Time Spent
+21 Hours from scratch
+---
 ## Folder Structure
 src/
 ├─ assets/
