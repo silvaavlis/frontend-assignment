@@ -4,7 +4,7 @@ The frontend modelled after the given blueprint as the assignment.
 
 
 ## Live Demo
-
+https://frontend-assignment-git-main-silvaavlis-projects.vercel.app
 
 ## GitHub Repository
 🔗 https://github.com/silvaavlis/frontend-assignment
